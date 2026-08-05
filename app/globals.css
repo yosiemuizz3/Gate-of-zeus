@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at top, #1e3a8a, #0a0f2e);
+  color: white;
+  font-family: system-ui, sans-serif;
+}
